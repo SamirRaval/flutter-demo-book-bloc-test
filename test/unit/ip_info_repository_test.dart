@@ -92,7 +92,6 @@ void main() {
       when(() => dio.get(any())).thenThrow(FormatException('bad json'));
 
       expect(() => repository.getIpInfo(), throwsA(isA<Failure>()));
-
     });
   });
 }

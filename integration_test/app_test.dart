@@ -32,7 +32,6 @@ void main() {
 
     await tester.pumpAndSettle(const Duration(seconds: 10));
 
-
     expect(find.text('IP'), findsOneWidget);
     expect(find.text('City'), findsOneWidget);
     expect(find.byType(CircularProgressIndicator), findsNothing);

@@ -32,7 +32,7 @@ class IpInfoBloc extends Bloc<IpInfoEvent, IpInfoState> {
   final IpInfoRepository repository;
 
   IpInfoBloc(this.repository) : super(IpInfoInitial()) {
-    on<IpInfoRequested>(fetchData,transformer: droppable());
+    on<IpInfoRequested>(fetchData, transformer: droppable());
   }
 
   FutureOr<void> fetchData(event, emit) async {

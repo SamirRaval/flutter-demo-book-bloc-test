@@ -9,16 +9,17 @@ class ResponseData {
   String? timezone;
   String? readme;
 
-  ResponseData(
-      {this.ip,
-        this.city,
-        this.region,
-        this.country,
-        this.loc,
-        this.org,
-        this.postal,
-        this.timezone,
-        this.readme});
+  ResponseData({
+    this.ip,
+    this.city,
+    this.region,
+    this.country,
+    this.loc,
+    this.org,
+    this.postal,
+    this.timezone,
+    this.readme,
+  });
 
   ResponseData.fromJson(Map<String, dynamic> json) {
     ip = json['ip'] ?? '';
@@ -47,10 +48,8 @@ class ResponseData {
   }
 }
 
-
-class Failure implements Exception{
+class Failure implements Exception {
   final String message;
 
   const Failure(this.message);
-
 }
